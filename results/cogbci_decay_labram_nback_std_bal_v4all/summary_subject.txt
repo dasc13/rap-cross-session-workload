@@ -1,0 +1,9 @@
+# cogbci_decay_labram_nback_std_bal_v4all — participant-level inference (one value per subject = mean over seeds)
+# unique subjects 27; calibrated within 0.448 week1 0.359 week2 0.367 | population 0.352 / 0.374 / 0.365
+                       condition  mean_acc  sd_subjects  n_subjects  delta  ci95_lo  ci95_hi  perm_p  hl_delta  frac_improved  wilcoxon_p
+decay: calibrated within → week1     0.448        0.091          27  0.089    0.047    0.129   0.000     0.089          0.741       0.001
+decay: calibrated within → week2     0.448        0.091          27  0.081    0.046    0.120   0.000     0.075          0.815       0.000
+        calibrated week1 → week2     0.359        0.057          27 -0.007   -0.034    0.016   0.571    -0.004          0.481       0.750
+ calibrated − population, within     0.448        0.091          27  0.096    0.060    0.132   0.000     0.095          0.815       0.000
+  calibrated − population, week1     0.359        0.057          27 -0.014   -0.039    0.010   0.262    -0.015          0.407       0.290
+  calibrated − population, week2     0.367        0.044          27  0.002   -0.017    0.020   0.866     0.001          0.481       0.949

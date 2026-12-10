@@ -1,0 +1,9 @@
+## Cross-session decay, labram matb, 27 subjects, 7 seeds (chance 0.33)
+calibrated head : within 0.551  week1 0.456  week2 0.472
+population head : within 0.546  week1 0.530  week2 0.531
+decay: calibrated within → week 1                mean 0.551 vs 0.456  Δ +0.095  frac>0 0.85  p 2.86e-28  n 189
+decay: calibrated within → week 2                mean 0.551 vs 0.472  Δ +0.079  frac>0 0.83  p 6e-23  n 189
+calibrated week 1 → week 2                       mean 0.456 vs 0.472  Δ -0.016  frac>0 0.38  p 4.18e-05  n 189
+calibrated vs population, same session           mean 0.551 vs 0.546  Δ +0.005  frac>0 0.52  p 0.475  n 189
+calibrated vs population, one week later         mean 0.456 vs 0.530  Δ -0.075  frac>0 0.11  p 4.98e-27  n 189
+calibrated vs population, two weeks later        mean 0.472 vs 0.531  Δ -0.060  frac>0 0.16  p 4.46e-23  n 189

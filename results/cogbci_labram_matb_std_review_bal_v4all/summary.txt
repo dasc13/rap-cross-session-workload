@@ -1,0 +1,107 @@
+# review arms: cogbci_labram_matb_std_review_bal_v4all | 27 subjects | k=5 | head backend torch | per-subject means over seeds
+
+## Alignment arms (accuracy on session-3 queries; head retrained per mode)
+mode                  causal_centre_w15  causal_centre_w15_postwarm  causal_centre_w30  causal_centre_w30_postwarm  causal_centre_w60  causal_centre_w60_postwarm  none  none_postwarm_w15  none_postwarm_w30  none_postwarm_w60  rest_centre  session_centre  session_std
+cond                                                                                                                                                                                                                                                                      
+baseline                          0.512                       0.510              0.526                       0.526              0.551                       0.564 0.531              0.532              0.536              0.547        0.528           0.564        0.560
+baseline_within                     NaN                         NaN                NaN                         NaN                NaN                         NaN 0.531                NaN                NaN                NaN        0.527           0.565        0.560
+cross_oracle                      0.510                       0.508              0.521                       0.522              0.544                       0.556 0.540                NaN                NaN                NaN        0.535           0.555        0.549
+cross_permuted                      NaN                         NaN                NaN                         NaN                NaN                         NaN 0.506                NaN                NaN                NaN        0.498           0.539        0.530
+cross_population                    NaN                         NaN                NaN                         NaN                NaN                         NaN 0.516                NaN                NaN                NaN        0.508           0.543        0.537
+retrieval_only_cross                NaN                         NaN                NaN                         NaN                NaN                         NaN 0.484                NaN                NaN                NaN        0.480           0.483        0.482
+within_oracle                       NaN                         NaN                NaN                         NaN                NaN                         NaN 0.559                NaN                NaN                NaN        0.550           0.578        0.572
+
+## Nearest-neighbour diagnostics (mean over subjects)
+mode                             none  rest_centre  session_centre  session_std
+mixed_null_from_session3        0.199        0.199           0.199        0.199
+same_label_topk_cross           0.442        0.433           0.444        0.444
+same_label_top1_cross           0.459        0.442           0.470        0.465
+same_label_topk_within          0.462        0.456           0.461        0.461
+chance_same_label               0.333        0.333           0.333        0.333
+mixed_frac_from_session3        0.306        0.518           0.242        0.233
+mixed_share_session3            0.199        0.199           0.199        0.199
+mixed_same_label                0.463        0.456           0.463        0.462
+mixed_same_label_old_neighbours 0.447        0.438           0.449        0.449
+
+## Causal centring (session 3 in time order; warm-up W epochs)
+condition
+baseline@causal_centre_w15                0.512
+baseline@causal_centre_w15_postwarm       0.510
+baseline@causal_centre_w30                0.526
+baseline@causal_centre_w30_postwarm       0.526
+baseline@causal_centre_w60                0.551
+baseline@causal_centre_w60_postwarm       0.564
+cross_oracle@causal_centre_w15            0.510
+cross_oracle@causal_centre_w15_postwarm   0.508
+cross_oracle@causal_centre_w30            0.521
+cross_oracle@causal_centre_w30_postwarm   0.522
+cross_oracle@causal_centre_w60            0.544
+cross_oracle@causal_centre_w60_postwarm   0.556
+
+## Mixed-store null (class-matched expected same-session share)
+                mixed_frac_from_session3  mixed_null_from_session3  mixed_share_session3
+mode                                                                                    
+none                               0.306                     0.199                 0.199
+rest_centre                        0.518                     0.199                 0.199
+session_centre                     0.242                     0.199                 0.199
+session_std                        0.233                     0.199                 0.199
+
+## k sweep (unaligned)
+             cross_oracle  cross_oracle_no_smoothing  cross_oracle_no_prior_correction  retrieval_only_cross  within_oracle  baseline  baseline_within
+k  weighted                                                                                                                                           
+1  False            0.535                      0.459                             0.534                 0.459          0.543     0.531            0.531
+   True             0.535                      0.459                             0.534                 0.459          0.543     0.531            0.531
+3  False            0.539                      0.528                             0.539                 0.466          0.556     0.531            0.531
+   True             0.540                      0.528                             0.540                 0.479          0.556     0.531            0.531
+5  False            0.540                      0.534                             0.540                 0.484          0.559     0.531            0.531
+   True             0.540                      0.534                             0.540                 0.490          0.560     0.531            0.531
+10 False            0.544                      0.539                             0.544                 0.487          0.556     0.531            0.531
+   True             0.545                      0.540                             0.546                 0.496          0.559     0.531            0.531
+20 False            0.544                      0.542                             0.544                 0.482          0.549     0.531            0.531
+   True             0.545                      0.544                             0.545                 0.486          0.554     0.531            0.531
+50 False            0.545                      0.545                             0.545                 0.490          0.535     0.531            0.531
+   True             0.547                      0.546                             0.547                 0.494          0.545     0.531            0.531
+
+## Balanced metrics (unaligned, k=5)
+condition     baseline  cross_oracle
+acc              0.531         0.540
+balanced_acc     0.531         0.540
+macro_f1         0.506         0.525
+recall_0         0.740         0.756
+recall_1         0.390         0.412
+recall_2         0.464         0.453
+pred_share_0     0.383         0.391
+pred_share_1     0.296         0.306
+pred_share_2     0.320         0.303
+
+## Sequential write-back (accuracy per session; baseline = population head on the same epochs)
+                        acc       n  baseline_session  store_size  store_purity
+mode      tau session                                                          
+oracle    0.0 1       0.628 201.000             0.542     201.000         1.000
+              2       0.554 201.000             0.530     402.000         1.000
+              3       0.561 201.000             0.531     603.000         1.000
+predicted 0.4 1       0.471 201.000             0.542     199.106         0.473
+              2       0.476 201.000             0.530     398.984         0.475
+              3       0.488 201.000             0.531     598.831         0.480
+          0.5 1       0.465 201.000             0.542     183.259         0.478
+              2       0.471 201.000             0.530     371.164         0.480
+              3       0.484 201.000             0.531     559.656         0.485
+          0.6 1       0.459 201.000             0.542     148.138         0.498
+              2       0.465 201.000             0.530     314.000         0.497
+              3       0.476 201.000             0.531     481.968         0.501
+          0.7 1       0.473 201.000             0.542      96.275         0.596
+              2       0.444 201.000             0.530     221.180         0.564
+              3       0.455 201.000             0.531     349.534         0.559
+          0.8 1       0.484 201.000             0.542      55.619         0.693
+              2       0.445 201.000             0.530     138.302         0.673
+              3       0.442 201.000             0.531     224.577         0.650
+
+## Sequential loop: block-order sensitivity (session-3 accuracy, mean over subjects, per order)
+order             0     1     2
+mode      tau                  
+oracle    0.0 0.561 0.559 0.558
+predicted 0.4 0.488   NaN   NaN
+          0.5 0.484 0.484 0.485
+          0.6 0.476   NaN   NaN
+          0.7 0.455   NaN   NaN
+          0.8 0.442 0.443 0.443

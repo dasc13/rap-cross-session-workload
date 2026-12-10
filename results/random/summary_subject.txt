@@ -1,0 +1,21 @@
+# random — participant-level inference (one value per subject = mean over seeds)
+# unique subjects 47; appearances per subject as test subject: min 2, median 6, max 10
+              condition  mean_acc  sd_subjects  n_subjects  delta  ci95_lo  ci95_hi  perm_p  hl_delta  frac_improved  wilcoxon_p
+               a1_block     0.675        0.135          47  0.101    0.057    0.151   0.000     0.076          0.681       0.000
+              a1_oracle     0.665        0.133          47  0.104    0.061    0.151   0.000     0.077          0.766       0.000
+            a1_permuted     0.525        0.052          47 -0.036   -0.060   -0.013   0.003    -0.038          0.362       0.004
+          a1_population     0.538        0.073          47 -0.022   -0.041   -0.002   0.032    -0.027          0.277       0.014
+a1_predicted_nested_tau     0.537        0.104          27 -0.013   -0.037    0.011   0.314    -0.009          0.407       0.278
+      a1_predicted_t0.5     0.559        0.102          47 -0.002   -0.015    0.012   0.808    -0.003          0.468       0.735
+      a1_predicted_t0.6     0.536        0.075          47 -0.025   -0.041   -0.008   0.006    -0.026          0.298       0.004
+      a1_predicted_t0.7     0.538        0.057          47 -0.023   -0.041   -0.005   0.014    -0.022          0.383       0.012
+      a1_predicted_t0.8     0.556        0.091          47 -0.004   -0.012    0.004   0.292    -0.003          0.191       0.166
+      a1_predicted_t0.9     0.560        0.101          47 -0.001   -0.002    0.000   0.252     0.000          0.000       0.109
+            a1_shuffled     0.522        0.072          47 -0.038   -0.060   -0.015   0.001    -0.042          0.255       0.001
+               baseline     0.561        0.101          47    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+         baseline_block     0.574        0.119          47    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+ baseline_nested_subset     0.550        0.105          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+  pseudo_half_retrieval     0.479        0.068          47 -0.021   -0.039   -0.000   0.033    -0.027          0.298       0.002
+   retrieval_only_block     0.647        0.141          47  0.073    0.023    0.127   0.011     0.058          0.596       0.043
+  retrieval_only_oracle     0.645        0.137          47  0.085    0.039    0.135   0.000     0.056          0.638       0.002
+retrieval_only_shuffled     0.511        0.054          47 -0.050   -0.077   -0.020   0.002    -0.060          0.234       0.000

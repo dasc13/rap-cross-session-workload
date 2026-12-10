@@ -1,0 +1,9 @@
+## Cross-session decay, reve matb, 27 subjects, 7 seeds (chance 0.33)
+calibrated head : within 0.672  week1 0.493  week2 0.466
+population head : within 0.559  week1 0.550  week2 0.527
+decay: calibrated within → week 1                mean 0.672 vs 0.493  Δ +0.179  frac>0 0.96  p 2.37e-32  n 189
+decay: calibrated within → week 2                mean 0.672 vs 0.466  Δ +0.205  frac>0 0.99  p 1.34e-32  n 189
+calibrated week 1 → week 2                       mean 0.493 vs 0.466  Δ +0.027  frac>0 0.60  p 1.63e-05  n 189
+calibrated vs population, same session           mean 0.672 vs 0.559  Δ +0.112  frac>0 0.80  p 1.68e-21  n 189
+calibrated vs population, one week later         mean 0.493 vs 0.550  Δ -0.057  frac>0 0.28  p 3.1e-12  n 189
+calibrated vs population, two weeks later        mean 0.466 vs 0.527  Δ -0.061  frac>0 0.24  p 1.53e-12  n 189

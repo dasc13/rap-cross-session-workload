@@ -1,0 +1,162 @@
+{
+  "script": "run_c1.py",
+  "timestamp_local": "2026-12-01T17:06:06+11:00",
+  "argv": [
+    "src\\run_c1.py",
+    "--mode",
+    "c1b",
+    "--registration",
+    "https://osf.io/t8xnf"
+  ],
+  "args": {
+    "mode": "c1b",
+    "train": "1-17,25,26,29",
+    "test": "18-24",
+    "encoders": [
+      "labram",
+      "reve",
+      "bandpower"
+    ],
+    "seeds": 20,
+    "k": 5,
+    "exclude_interrupted": false,
+    "dry_run": false,
+    "registration": "https://osf.io/t8xnf",
+    "seen_tag": "v4dev",
+    "unseen_tag": "v4unseen"
+  },
+  "git": {
+    "commit": "6c2d9d576495fbcb66f5dfd1cb986877fafb9e95",
+    "clean": true,
+    "uncommitted_or_untracked": ""
+  },
+  "versions": {
+    "python": "3.10.20",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "pandas": "2.3.3",
+    "torch": "2.5.1+cu121",
+    "mne": "1.12.1",
+    "timm": "0.4.12",
+    "cuda": "12.1",
+    "gpu": "NVIDIA GeForce RTX 3070"
+  },
+  "input_sha256": {
+    "results\\cogbci_labram_v4dev\\embeddings.npz": "0c71667d46c59e9f84776a4b197172026b6aa526257afe731836ff2f434c2114",
+    "results\\cogbci_labram_v4unseen\\embeddings.npz": "cbf39baafc54d7906328dc698d8da36478e5c13ee01efe0ea5361e2dad4b77fd",
+    "results\\cogbci_reve_v4dev\\embeddings.npz": "e4cc48c78593b4a488992e5d07b872a0e92e634343d34606f9d7a700eae504ee",
+    "results\\cogbci_reve_v4unseen\\embeddings.npz": "e75ef1cd49b77e57ccff3e47e97fcaed4fa9fc6b9de42b7b1dfbeb66c8fc3171",
+    "results\\cogbci_bandpower_v4dev\\embeddings.npz": "d2913e8919280c99a940054cd3d1b4f12d46fa3bfa4911fce16b0a3dad7a29c7",
+    "results\\cogbci_bandpower_v4unseen\\embeddings.npz": "fc93d15022fc537fb11276576c7d33b4f0b4d7ddc82e7c2c1ab65a023af4c076",
+    "doc\\Paper1_Locked_Analysis_Plan.md": "83587e67d96432e99547f9f4b244f1a8a1e78bb3f8b3a203f5976c4e6ec039a9"
+  },
+  "plan": "doc/Paper1_Locked_Analysis_Plan.md v1.4, Amendment 1",
+  "mode": "c1b",
+  "sesoi": 0.05,
+  "alpha": 0.05,
+  "dry_run": false,
+  "registration": "https://osf.io/t8xnf",
+  "subjects": {
+    "labram": {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        25,
+        26,
+        29
+      ],
+      "test": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "reve": {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        25,
+        26,
+        29
+      ],
+      "test": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "bandpower": {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        25,
+        26,
+        29
+      ],
+      "test": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  },
+  "device": "cuda"
+}

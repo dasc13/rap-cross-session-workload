@@ -1,0 +1,21 @@
+# cogbci_reve_nback_std_bal_v4all — participant-level inference (one value per subject = mean over seeds)
+# unique subjects 27; appearances per subject as test subject: min 7, median 7, max 7
+             condition  mean_acc  sd_subjects  n_subjects  delta  ci95_lo  ci95_hi  perm_p  hl_delta  frac_improved  wilcoxon_p
+              baseline     0.398        0.068          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+baseline_nested_subset     0.397        0.075          19    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+       baseline_within     0.397        0.073          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+          cross_oracle     0.394        0.058          27 -0.004   -0.016    0.009   0.577    -0.004          0.444       0.386
+   cross_other_subject     0.389        0.049          27 -0.009   -0.019    0.001   0.103    -0.007          0.444       0.220
+        cross_permuted     0.385        0.051          27 -0.013   -0.021   -0.005   0.004    -0.012          0.296       0.005
+      cross_population     0.388        0.056          27 -0.010   -0.018   -0.001   0.037    -0.009          0.333       0.049
+cross_predicted_nested     0.364        0.045          19 -0.033   -0.051   -0.014   0.004    -0.033          0.263       0.003
+  cross_predicted_t0.4     0.375        0.051          27 -0.023   -0.035   -0.010   0.003    -0.023          0.222       0.002
+  cross_predicted_t0.5     0.377        0.049          27 -0.021   -0.035   -0.006   0.011    -0.020          0.296       0.011
+  cross_predicted_t0.6     0.373        0.048          27 -0.025   -0.041   -0.008   0.007    -0.025          0.259       0.006
+  cross_predicted_t0.7     0.371        0.045          27 -0.027   -0.046   -0.009   0.008    -0.025          0.296       0.010
+  cross_predicted_t0.8     0.371        0.050          27 -0.027   -0.045   -0.010   0.007    -0.026          0.259       0.004
+       cross_s1_oracle     0.394        0.069          27 -0.004   -0.021    0.014   0.699    -0.005          0.519       0.645
+  retrieval_only_cross     0.348        0.043          27 -0.050   -0.076   -0.022   0.002    -0.051          0.222       0.001
+ retrieval_only_within     0.527        0.072          27  0.130    0.094    0.165   0.000     0.122          0.889       0.000
+subject_head_s12_to_s3     0.402        0.104          27  0.004   -0.042    0.053   0.878     0.001          0.481       0.934
+         within_oracle     0.498        0.081          27  0.101    0.079    0.125   0.000     0.095          1.000       0.000

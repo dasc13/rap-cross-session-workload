@@ -1,0 +1,6 @@
+# Install into the conda env AFTER environment.yml. torch/torchvision need the CUDA index:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision==0.20.1
+timm==0.4.12
+einops==0.8.2

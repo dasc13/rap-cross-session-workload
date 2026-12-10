@@ -1,0 +1,21 @@
+# head_strength — participant-level inference (one value per subject = mean over seeds)
+# unique subjects 40
+                         condition  mean_acc  sd_subjects  n_subjects  delta  ci95_lo  ci95_hi  perm_p  hl_delta  frac_improved  wilcoxon_p
+              bandpower / logreg_C     0.803        0.149          40    NaN    0.756    0.848     NaN       NaN            NaN         NaN
+               bandpower / svm_rbf     0.789        0.151          40    NaN    0.742    0.834     NaN       NaN            NaN         NaN
+          bandpower / torch_linear     0.787        0.149          40    NaN    0.741    0.831     NaN       NaN            NaN         NaN
+bandpower: logreg_C − torch_linear     0.803        0.149          40  0.016    0.005    0.027   0.005     0.014          0.625       0.001
+     bandpower: svm_rbf − logreg_C     0.789        0.151          40 -0.015   -0.038    0.008   0.244    -0.012          0.350       0.198
+                 labram / logreg_C     0.686        0.119          40    NaN    0.649    0.722     NaN       NaN            NaN         NaN
+                  labram / svm_rbf     0.686        0.127          40    NaN    0.647    0.725     NaN       NaN            NaN         NaN
+             labram / torch_linear     0.639        0.142          40    NaN    0.596    0.682     NaN       NaN            NaN         NaN
+   labram: logreg_C − torch_linear     0.686        0.119          40  0.047    0.026    0.068   0.000     0.046          0.750       0.000
+        labram: svm_rbf − logreg_C     0.686        0.127          40  0.000   -0.017    0.016   0.972     0.001          0.475       0.863
+                 random / logreg_C     0.595        0.098          40    NaN    0.565    0.625     NaN       NaN            NaN         NaN
+                  random / svm_rbf     0.609        0.111          40    NaN    0.576    0.642     NaN       NaN            NaN         NaN
+             random / torch_linear     0.555        0.111          40    NaN    0.521    0.587     NaN       NaN            NaN         NaN
+   random: logreg_C − torch_linear     0.595        0.098          40  0.039    0.018    0.061   0.001     0.036          0.700       0.001
+        random: svm_rbf − logreg_C     0.609        0.111          40  0.014   -0.012    0.040   0.300     0.013          0.450       0.353
+     bandpower − labram (logreg_C)     0.803        0.149          40  0.117    0.080    0.155   0.000     0.116          0.925       0.000
+     bandpower − random (logreg_C)     0.803        0.149          40  0.209    0.164    0.253   0.000     0.219          0.900       0.000
+        labram − random (logreg_C)     0.686        0.119          40  0.091    0.062    0.120   0.000     0.094          0.800       0.000

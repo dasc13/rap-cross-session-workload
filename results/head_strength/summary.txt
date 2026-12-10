@@ -1,0 +1,10 @@
+  encoder         head  mean   std  count
+bandpower     logreg_C 0.805 0.146     70
+bandpower      svm_rbf 0.785 0.156     70
+bandpower torch_linear 0.790 0.146     70
+   labram     logreg_C 0.693 0.117     70
+   labram      svm_rbf 0.693 0.125     70
+   labram torch_linear 0.642 0.138     70
+   random     logreg_C 0.589 0.100     70
+   random      svm_rbf 0.615 0.122     70
+   random torch_linear 0.555 0.107     70

@@ -1,0 +1,4 @@
+encoder,n_subjects,baseline,cross_oracle,delta,upper95_onesided,n_improved,p_exact,n_sign_patterns,p_holm,reject_H0,decision
+labram,7,0.35628412126472486,0.3886317502920744,0.03234762902734963,0.06414491619846859,6,0.359375,128,0.71875,False,H0 not rejected: inconclusive at this sample size; reported with its interval and not reinterpreted.
+reve,7,0.3878704700115631,0.3925908699172788,0.004720399905715612,0.04024740763112854,3,0.0546875,128,0.1640625,False,H0 not rejected: inconclusive at this sample size; reported with its interval and not reinterpreted.
+bandpower,7,0.3718633589949409,0.432818239100589,0.06095488010564809,0.12024063046077109,5,0.671875,128,0.71875,False,H0 not rejected: inconclusive at this sample size; reported with its interval and not reinterpreted.

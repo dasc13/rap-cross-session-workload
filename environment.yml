@@ -1,0 +1,12 @@
+name: eeg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - matplotlib
+  - faiss-cpu
+  - numpy[version='<2']
+  - jupyter
+  - scipy
+  - mne
+  - scikit-learn

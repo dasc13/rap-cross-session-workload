@@ -1,0 +1,75 @@
+{
+  "script": "f1_stats.py",
+  "timestamp_local": "2026-12-02T08:24:26+11:00",
+  "argv": [
+    "f1_stats.py",
+    "--notebook",
+    "D:\\eeg_thesis_data\\COG-BCI_v4\\notebook.mat"
+  ],
+  "args": {
+    "tag": "bal_v4all",
+    "notebook": "D:\\eeg_thesis_data\\COG-BCI_v4\\notebook.mat",
+    "c1b_dir": "C:\\code\\eeg_thesis\\src\\..\\results\\c1b_v4_unseen"
+  },
+  "git": {
+    "commit": "db3bd235ccd3d8287f57757568e358a01730c314",
+    "clean": false,
+    "uncommitted_or_untracked": "M src/f1_stats.py\n?? src/make_fig_gains.py"
+  },
+  "versions": {
+    "python": "3.10.20",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "pandas": "2.3.3",
+    "torch": "2.5.1+cu121",
+    "mne": "1.12.1",
+    "timm": "0.4.12",
+    "cuda": "12.1",
+    "gpu": "NVIDIA GeForce RTX 3070"
+  },
+  "input_sha256": {
+    "results\\cogbci_labram_nback_std_bal_v4all\\per_subject.csv": "5f11100980f89383de543fd5d4f448eaa03f43b49abdec3f4d434b73716df27e",
+    "results\\cogbci_reve_nback_std_bal_v4all\\per_subject.csv": "5ae061accdb5c043637616b749fd34378afbef539148a61ae08b49d569ac3dad",
+    "results\\cogbci_bandpower_nback_std_bal_v4all\\per_subject.csv": "0c20cd4a603015c52cea9589d48e612a3120d3f38d62d58473cfc158840c21d3",
+    "results\\c1b_v4_unseen\\per_subject.csv": "22f5ce644b083e88c2f439b5156afc98479106d41e02ac3f08e7070faf998d34"
+  },
+  "dropped_interrupted": [
+    2,
+    5,
+    8,
+    9,
+    12,
+    16,
+    22,
+    29
+  ],
+  "interrupted_sessions": {
+    "2": [
+      1
+    ],
+    "5": [
+      2
+    ],
+    "8": [
+      1
+    ],
+    "9": [
+      1
+    ],
+    "12": [
+      2
+    ],
+    "16": [
+      2
+    ],
+    "22": [
+      3
+    ],
+    "29": [
+      3
+    ]
+  },
+  "notebook": "D:\\eeg_thesis_data\\COG-BCI_v4\\notebook.mat",
+  "notebook_sha256": "b64f9458aac41aaf13b4789e76ee7de7f03f579a651574e36fd137ee8e02fc08"
+}

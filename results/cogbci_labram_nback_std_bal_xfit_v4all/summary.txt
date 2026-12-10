@@ -1,0 +1,49 @@
+# Cross-session: cogbci_labram_nback_std_bal_xfit_v4all | seeds=7 k=5 | 27 subjects
+
+## Accuracy on test subjects' session 3 (mean ± SD over subjects, all seeds)
+
+             condition  mean_acc    sd  n_subject_runs  delta_vs_baseline  frac_improved  wilcoxon_p
+              baseline     0.365 0.055             189              0.000          0.000         NaN
+       baseline_within     0.368 0.065             189              0.000          0.000         NaN
+         within_oracle     0.459 0.071             189              0.091          0.889       0.000
+ retrieval_only_within     0.456 0.067             189              0.088          0.815       0.000
+          cross_oracle     0.384 0.062             189              0.019          0.688       0.000
+  retrieval_only_cross     0.368 0.050             189              0.003          0.492       0.557
+       cross_s1_oracle     0.369 0.054             189              0.004          0.487       0.268
+        cross_permuted     0.352 0.042             189             -0.013          0.360       0.000
+   cross_other_subject     0.355 0.041             189             -0.010          0.407       0.018
+      cross_population     0.358 0.044             189             -0.007          0.439       0.033
+  cross_predicted_t0.4     0.358 0.037             189             -0.007          0.423       0.035
+  cross_predicted_t0.5     0.346 0.031             189             -0.019          0.328       0.000
+  cross_predicted_t0.6     0.350 0.034             189             -0.015          0.291       0.000
+  cross_predicted_t0.7     0.359 0.043             189             -0.007          0.190       0.015
+  cross_predicted_t0.8     0.365 0.045             189             -0.000          0.122       0.819
+subject_head_s12_to_s3     0.380 0.059             189              0.015          0.566       0.002
+cross_predicted_nested     0.360 0.042             189             -0.005          0.243       0.066
+baseline_nested_subset     0.365 0.055             189              0.000          0.000         NaN
+
+
+## Predicted-label store: tau sweep
+
+      acc  coverage  baseline  advantage
+tau                                     
+0.4 0.358     0.577     0.365     -0.007
+0.5 0.346     0.113     0.365     -0.019
+0.6 0.350     0.020     0.365     -0.015
+0.7 0.359     0.004     0.365     -0.007
+0.8 0.365     0.001     0.365     -0.000
+
+nested tau* per seed: [0.4, 0.5, 0.6, 0.7, 0.8]
+
+
+## Similarity structure (mean cosine, mean ± SD over subjects)
+
+                          mean    std
+pair                                 
+between_subjects        0.0092 0.0714
+diff_label_diff_session 0.1248 0.0726
+diff_label_same_session 0.1542 0.0723
+rest_same_session       0.1587 0.0875
+rest_session1_vs_3      0.1312 0.0832
+same_label_diff_session 0.1303 0.0718
+same_label_same_session 0.1800 0.0704

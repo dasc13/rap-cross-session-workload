@@ -1,0 +1,4 @@
+encoder,n_subjects,baseline,cross_oracle,delta,upper95_onesided,n_improved,p_exact,n_sign_patterns,p_holm,reject_H0,decision
+labram,9,0.48734168684514123,0.4289635264187266,-0.058378160426414735,-0.027195948105042198,2,0.001953125,512,0.005859375,True,"H0 rejected: in subjects not used for any development, the data are incompatible with a five-point benefit."
+reve,9,0.6424016107597281,0.5888065184115245,-0.05359509234820353,-0.030190519323441117,2,0.001953125,512,0.005859375,True,"H0 rejected: in subjects not used for any development, the data are incompatible with a five-point benefit."
+bandpower,9,0.6188595084600439,0.5830157987727005,-0.035843709687343434,0.004600991738174142,3,0.0078125,512,0.0078125,True,"H0 rejected: in subjects not used for any development, the data are incompatible with a five-point benefit."

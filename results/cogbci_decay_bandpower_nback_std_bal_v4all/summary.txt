@@ -1,0 +1,9 @@
+## Cross-session decay, bandpower nback, 27 subjects, 7 seeds (chance 0.33)
+calibrated head : within 0.773  week1 0.382  week2 0.385
+population head : within 0.391  week1 0.393  week2 0.394
+decay: calibrated within → week 1                mean 0.773 vs 0.382  Δ +0.391  frac>0 1.00  p 9.12e-33  n 189
+decay: calibrated within → week 2                mean 0.773 vs 0.385  Δ +0.387  frac>0 1.00  p 9.13e-33  n 189
+calibrated week 1 → week 2                       mean 0.382 vs 0.385  Δ -0.003  frac>0 0.51  p 0.593  n 189
+calibrated vs population, same session           mean 0.773 vs 0.391  Δ +0.382  frac>0 0.99  p 1.33e-32  n 189
+calibrated vs population, one week later         mean 0.382 vs 0.393  Δ -0.011  frac>0 0.46  p 0.314  n 189
+calibrated vs population, two weeks later        mean 0.385 vs 0.394  Δ -0.009  frac>0 0.46  p 0.397  n 189

@@ -1,0 +1,12 @@
+interrupted sessions (v4 notebook): {2: [1], 5: [2], 8: [1], 9: [1], 12: [2], 16: [2], 22: [3], 29: [3]}
+
+                       analysis   encoder  n  baseline  cross_oracle   delta  upper95_onesided  n_improved  n_patterns  p_exact  p_holm  reject_H0
+F1 all 27 (partly confirmatory)    labram 27    0.3652        0.3839  0.0187            0.0311          19   134217728   0.0002  0.0004       True
+F1 all 27 (partly confirmatory)      reve 27    0.3979        0.3941 -0.0038            0.0069          12   134217728   0.0000  0.0000       True
+F1 all 27 (partly confirmatory) bandpower 27    0.3942        0.4181  0.0238            0.0474          18   134217728   0.0445  0.0445       True
+      F9 F1 without interrupted    labram 19    0.3618        0.3756  0.0138            0.0282          13      524288   0.0004  0.0008       True
+      F9 F1 without interrupted      reve 19    0.3917        0.3862 -0.0055            0.0059           9      524288   0.0000  0.0000       True
+      F9 F1 without interrupted bandpower 19    0.3879        0.4131  0.0252            0.0540          12      524288   0.0918  0.0918      False
+     F9 C1b without interrupted    labram  6    0.3481        0.3758  0.0277            0.0648           5          64   0.3438  0.6875      False
+     F9 C1b without interrupted      reve  6    0.3826        0.3777 -0.0049            0.0344           2          64   0.0469  0.1406      False
+     F9 C1b without interrupted bandpower  6    0.3760        0.4372  0.0612            0.1294           4          64   0.6719  0.6875      False

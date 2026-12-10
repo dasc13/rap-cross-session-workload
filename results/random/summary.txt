@@ -1,0 +1,108 @@
+# Diagnostics: encoder=random, seeds=20, k=5
+
+## Per-condition accuracy (mean ± SD over test subjects, all seeds pooled)
+
+              condition  mean_acc    sd  pooled_acc  n_subject_runs  delta_vs_baseline  frac_subjects_improved  wilcoxon_p
+               baseline     0.565 0.123       0.565             280              0.000                   0.000         NaN
+              a1_oracle     0.659 0.146       0.659             280              0.094                   0.682       0.000
+  retrieval_only_oracle     0.641 0.151       0.641             280              0.076                   0.589       0.000
+            a1_permuted     0.524 0.112       0.524             280             -0.041                   0.318       0.000
+            a1_shuffled     0.527 0.130       0.527             280             -0.038                   0.343       0.000
+retrieval_only_shuffled     0.513 0.129       0.513             280             -0.052                   0.332       0.000
+          a1_population     0.540 0.122       0.540             280             -0.025                   0.343       0.000
+      a1_predicted_t0.5     0.562 0.130       0.562             280             -0.003                   0.439       0.640
+      a1_predicted_t0.6     0.536 0.112       0.536             280             -0.029                   0.339       0.000
+      a1_predicted_t0.7     0.539 0.100       0.539             280             -0.026                   0.204       0.000
+      a1_predicted_t0.8     0.561 0.118       0.561             280             -0.004                   0.071       0.208
+      a1_predicted_t0.9     0.564 0.123       0.564             280             -0.001                   0.000       0.109
+         baseline_block     0.576 0.137       0.576             280              0.000                   0.000         NaN
+               a1_block     0.671 0.140       0.671             280              0.096                   0.621       0.000
+   retrieval_only_block     0.643 0.138       0.643             280              0.068                   0.525       0.000
+  pseudo_half_retrieval     0.473 0.089       0.473             280             -0.027                   0.293       0.000
+a1_predicted_nested_tau     0.557 0.119       0.557             140             -0.014                   0.279       0.173
+ baseline_nested_subset     0.571 0.116       0.571             140              0.000                   0.000         NaN
+
+
+## Temporal-gap sweep (block split, true labels; mean over subjects)
+
+             baseline    a1  retrieval_only      n  advantage
+gap_seconds                                                  
+0               0.576 0.671           0.643 20.000      0.096
+4               0.572 0.662           0.638 20.000      0.090
+8               0.569 0.665           0.644 20.000      0.096
+12              0.569 0.664           0.642 20.000      0.095
+16              0.567 0.647           0.627 20.000      0.081
+20              0.562 0.648           0.630 20.000      0.087
+24              0.556 0.644           0.624 20.000      0.088
+28              0.552 0.646           0.632 20.000      0.094
+32              0.560 0.654           0.636 20.000      0.094
+36              0.561 0.659           0.642 20.000      0.098
+40              0.560 0.652           0.634 20.000      0.092
+
+
+## Predicted-label store: tau sweep (mean over subjects)
+
+      acc  coverage  baseline  advantage
+tau                                     
+0.5 0.562     1.000     0.565     -0.003
+0.6 0.536     0.343     0.565     -0.029
+0.7 0.539     0.069     0.565     -0.026
+0.8 0.561     0.009     0.565     -0.004
+0.9 0.564     0.000     0.565     -0.001
+
+
+Nested tau* per seed: [0.5, 0.6, 0.7, 0.8, 0.9]
+
+
+## Retrieved neighbours (oracle, random split)
+
+neighbours from the same recording as the query: 0.607
+neighbours carrying the same label:              0.607
+median |Δt| to same-recording neighbour: 36 s (IQR 16–60 s; random-pair expectation ≈ 40 s)
+
+
+## Similarity structure (mean cosine; mean ± SD over subjects)
+
+                             mean    std
+pair                                    
+between_subject_diff_label 0.9876 0.0019
+between_subject_same_label 0.9876 0.0019
+within_recording_diff_half 0.9895 0.0030
+within_recording_same_half 0.9899 0.0027
+within_subject_diff_label  0.9881 0.0038
+within_subject_same_label  0.9897 0.0027
+
+
+## Autocorrelation: mean cosine vs lag within a recording
+
+lag_seconds
+-1     0.9881
+ 4     0.9902
+ 8     0.9902
+ 12    0.9899
+ 16    0.9899
+ 20    0.9898
+ 24    0.9897
+ 28    0.9896
+ 32    0.9897
+ 36    0.9897
+ 40    0.9896
+ 44    0.9896
+ 48    0.9896
+ 52    0.9898
+ 56    0.9897
+ 60    0.9895
+ 64    0.9893
+ 68    0.9894
+ 72    0.9895
+ 76    0.9894
+ 80    0.9895
+ 84    0.9893
+ 88    0.9893
+ 92    0.9893
+ 96    0.9893
+ 100   0.9890
+ 104   0.9893
+ 108   0.9890
+ 112   0.9892
+ 116   0.9897

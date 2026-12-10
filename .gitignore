@@ -1,0 +1,7 @@
+data/*
+!data/README.md
+checkpoints/
+external/
+results/**/embeddings.npz
+__pycache__/
+*.pyc
