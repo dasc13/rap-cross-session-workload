@@ -17,8 +17,12 @@
 # (rest blocks are aligned with their own session reference). Covariances are shrunk slightly towards
 # trace(C)/C * I (lambda = 1e-3) to guarantee positive definiteness.
 #
-#   python prep_alignment_caches.py            (about 1-2 h on CPU; reads ../data/COG-BCI like prep_cogbci.py)
-import os, sys, time, numpy as np
+#   python prep_alignment_caches.py --data_dir <COG-BCI_v4 folder>      (about 1-2 h on CPU)
+#
+# --data_dir is REQUIRED and must be the COG-BCI version-4 release (prep_cogbci.py defaults to data/COG-BCI,
+# which may hold version 1 with duplicated recordings; see D51/D53). As a guard, every block is re-embedded with
+# the plain band-power function and must match results/cogbci_bandpower_v4all exactly before anything is written.
+import os, sys, time, argparse, numpy as np
 _HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _HERE)
 import prep_cogbci as P
 import run_manifest
@@ -57,8 +61,17 @@ def vec_upper(L):
 
 
 def main():
-    ch = [str(c) for c in np.load(os.path.join(R, "cogbci_bandpower_v4all", "embeddings.npz"), allow_pickle=False)["channels"]]
+    ap = argparse.ArgumentParser(); ap.add_argument("--data_dir", required=True, help="COG-BCI version-4 folder")
+    a = ap.parse_args()
+    P.DATA = os.path.abspath(a.data_dir)
+    print(f"data: {P.DATA}")
+    ref = np.load(os.path.join(R, "cogbci_bandpower_v4all", "embeddings.npz"), allow_pickle=False)
+    ch = [str(c) for c in ref["channels"]]
     print(f"{len(ch)} channels (from cogbci_bandpower_v4all)")
+    refkey = {}
+    for i, key in enumerate(zip(ref["subject"].tolist(), ref["session"].tolist(), ref["block"].tolist())):
+        refkey.setdefault(key, []).append(i)
+    refemb = ref["emb"]; checked = 0
     outs = {name: dict(emb=[], subject=[], session=[], family=[], level=[], block=[], pos=[])
             for name in ("bandpowerea", "riemannts", "riemannrc")}
     t0 = time.time()
@@ -76,6 +89,12 @@ def main():
                 except Exception as ex:
                     print(f"  {sub} S{ses} {stem}: EXCLUDED ({ex})"); continue
                 if eps is not None:
+                    idx = refkey.get((sid, ses, stem))                      # guard: same data and preprocessing as v4all
+                    bp = P.bandpower(eps)
+                    if idx is None or len(idx) != len(bp) or not np.allclose(bp, refemb[idx], atol=1e-4):
+                        sys.exit(f"MISMATCH {sub} S{ses} {stem}: this block does not reproduce results/cogbci_bandpower_v4all "
+                                 f"({'absent' if idx is None else f'{len(bp)} vs {len(idx)} epochs'}). Wrong --data_dir (version 1?). Nothing written.")
+                    checked += 1
                     blocks.append((stem, fam, lvl, eps))
             for fam in sorted(set(b[1] for b in blocks)):
                 fb = [b for b in blocks if b[1] == fam]
@@ -95,6 +114,10 @@ def main():
                         o["family"].append(np.full(n, fam)); o["level"].append(np.full(n, lvl))
                         o["block"].append(np.full(n, stem)); o["pos"].append(np.arange(n))
             print(f"  {sub} S{ses}: {len(blocks)} blocks ({time.time() - t0:.0f}s)")
+    n_ref = len({k for k in refkey if k[0] in EXPECT})
+    print(f"guard: {checked} blocks reproduced cogbci_bandpower_v4all exactly (reference has {n_ref})")
+    if checked != n_ref:
+        sys.exit("guard: block count differs from the v4all reference. Nothing written.")
     for name, o in outs.items():
         out = {k: np.concatenate(v) for k, v in o.items()}
         out["channels"] = np.array(ch)

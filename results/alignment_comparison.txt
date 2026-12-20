@@ -1,0 +1,77 @@
+family representation                                        method           labels      target_data causal                                          quantity  n   mean     lo     hi     p
+ nback         labram                               Population head             none             none    yes                                          accuracy 27  0.365  0.346  0.383   NaN
+ nback         labram              Self-labelled store (nested tau)             none earlier sessions    yes                          delta vs population head 27 -0.005 -0.017  0.006 0.404
+ nback         labram                   Oracle store (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.019  0.004  0.033 0.024
+ nback         labram          Subject-specific head (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.015 -0.005  0.035 0.178
+ nback         labram           Causal running-mean centring (W=60)             none    causal stream    yes    delta vs population head (post-warm-up epochs) 27  0.030  0.014  0.046 0.001
+ nback         labram                          Per-session centring             none    whole session     no                          delta vs population head 27  0.022  0.011  0.032 0.001
+ nback         labram                           CORAL (per session)             none    whole session     no                          delta vs population head 27  0.006 -0.007  0.017 0.387
+ nback         labram                   Oracle store after centring earlier sessions    whole session     no                             delta vs centred head 27  0.009 -0.006  0.023 0.256
+ nback         labram                      Oracle store after CORAL earlier sessions    whole session     no                               delta vs CORAL head 27  0.012 -0.005  0.029 0.165
+ nback         labram Within-session oracle store (upper reference)   target session   target session    yes delta vs population head (within-session queries) 27  0.091  0.071  0.113 0.000
+ nback           reve                               Population head             none             none    yes                                          accuracy 27  0.398  0.373  0.422   NaN
+ nback           reve              Self-labelled store (nested tau)             none earlier sessions    yes                          delta vs population head 27 -0.028 -0.043 -0.013 0.001
+ nback           reve                   Oracle store (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27 -0.004 -0.016  0.009 0.575
+ nback           reve          Subject-specific head (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.004 -0.042  0.052 0.878
+ nback           reve           Causal running-mean centring (W=60)             none    causal stream    yes    delta vs population head (post-warm-up epochs) 27  0.040  0.020  0.060 0.001
+ nback           reve                          Per-session centring             none    whole session     no                          delta vs population head 27  0.050  0.035  0.067 0.000
+ nback           reve                           CORAL (per session)             none    whole session     no                          delta vs population head 27  0.008 -0.008  0.023 0.364
+ nback           reve                   Oracle store after centring earlier sessions    whole session     no                             delta vs centred head 27 -0.014 -0.029  0.000 0.069
+ nback           reve                      Oracle store after CORAL earlier sessions    whole session     no                               delta vs CORAL head 27 -0.017 -0.029 -0.004 0.015
+ nback           reve Within-session oracle store (upper reference)   target session   target session    yes delta vs population head (within-session queries) 27  0.101  0.079  0.125 0.000
+ nback      bandpower                               Population head             none             none    yes                                          accuracy 27  0.394  0.368  0.423   NaN
+ nback      bandpower              Self-labelled store (nested tau)             none earlier sessions    yes                          delta vs population head 27 -0.013 -0.033  0.007 0.234
+ nback      bandpower                   Oracle store (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.024 -0.005  0.052 0.119
+ nback      bandpower          Subject-specific head (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.032 -0.034  0.097 0.367
+ nback      bandpower           Causal running-mean centring (W=60)             none    causal stream    yes    delta vs population head (post-warm-up epochs) 27  0.034  0.006  0.064 0.037
+ nback      bandpower                          Per-session centring             none    whole session     no                          delta vs population head 27  0.045  0.020  0.070 0.002
+ nback      bandpower                           CORAL (per session)             none    whole session     no                          delta vs population head 27 -0.002 -0.024  0.021 0.840
+ nback      bandpower                   Oracle store after centring earlier sessions    whole session     no                             delta vs centred head 27  0.047  0.023  0.071 0.000
+ nback      bandpower                      Oracle store after CORAL earlier sessions    whole session     no                               delta vs CORAL head 27  0.048  0.022  0.074 0.001
+ nback      bandpower Within-session oracle store (upper reference)   target session   target session    yes delta vs population head (within-session queries) 27  0.217  0.183  0.253 0.000
+ nback      bandpower              Euclidean alignment (raw signal)             none    whole session     no                          delta vs population head 27  0.000 -0.025  0.025 0.968
+ nback      bandpower        Oracle store after Euclidean alignment earlier sessions    whole session     no                                  delta vs EA head 27  0.025 -0.001  0.053 0.078
+ nback        riemann        Riemannian tangent space, no alignment             none             none    yes                                          accuracy 27  0.362  0.348  0.376   NaN
+ nback        riemann   Riemannian tangent space vs band power head             none             none    yes               delta vs band-power population head 27 -0.032 -0.060 -0.008 0.020
+ nback        riemann                        Riemannian re-centring             none    whole session     no                  delta vs unaligned tangent space 27  0.020 -0.008  0.048 0.199
+ nback        riemann              Riemannian re-centring, accuracy             none    whole session     no                                          accuracy 27  0.381  0.349  0.415   NaN
+ nback        riemann                   Oracle store, tangent space earlier sessions earlier sessions    yes                       delta vs tangent-space head 27  0.012 -0.000  0.025 0.083
+ nback        riemann                Oracle store after re-centring earlier sessions    whole session     no                          delta vs re-centred head 27  0.039  0.020  0.057 0.001
+  matb         labram                               Population head             none             none    yes                                          accuracy 27  0.531  0.505  0.557   NaN
+  matb         labram              Self-labelled store (nested tau)             none earlier sessions    yes                          delta vs population head 27 -0.031 -0.041 -0.021 0.000
+  matb         labram                   Oracle store (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.009 -0.002  0.019 0.111
+  matb         labram          Subject-specific head (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27 -0.004 -0.032  0.023 0.808
+  matb         labram           Causal running-mean centring (W=60)             none    causal stream    yes    delta vs population head (post-warm-up epochs) 27  0.017  0.002  0.032 0.039
+  matb         labram                          Per-session centring             none    whole session     no                          delta vs population head 27  0.032  0.020  0.045 0.000
+  matb         labram                           CORAL (per session)             none    whole session     no                          delta vs population head 27 -0.008 -0.026  0.011 0.427
+  matb         labram                   Oracle store after centring earlier sessions    whole session     no                             delta vs centred head 27 -0.008 -0.021  0.005 0.241
+  matb         labram                      Oracle store after CORAL earlier sessions    whole session     no                               delta vs CORAL head 27 -0.004 -0.018  0.009 0.581
+  matb         labram Within-session oracle store (upper reference)   target session   target session    yes delta vs population head (within-session queries) 27  0.028  0.015  0.040 0.000
+  matb           reve                               Population head             none             none    yes                                          accuracy 27  0.527  0.498  0.556   NaN
+  matb           reve              Self-labelled store (nested tau)             none earlier sessions    yes                          delta vs population head 27 -0.013 -0.024 -0.000 0.046
+  matb           reve                   Oracle store (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.019  0.008  0.030 0.003
+  matb           reve          Subject-specific head (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27 -0.014 -0.059  0.034 0.564
+  matb           reve           Causal running-mean centring (W=60)             none    causal stream    yes    delta vs population head (post-warm-up epochs) 27  0.069  0.040  0.104 0.000
+  matb           reve                          Per-session centring             none    whole session     no                          delta vs population head 27  0.082  0.052  0.117 0.000
+  matb           reve                           CORAL (per session)             none    whole session     no                          delta vs population head 27  0.002 -0.024  0.031 0.870
+  matb           reve                   Oracle store after centring earlier sessions    whole session     no                             delta vs centred head 27  0.000 -0.007  0.009 0.917
+  matb           reve                      Oracle store after CORAL earlier sessions    whole session     no                               delta vs CORAL head 27 -0.001 -0.011  0.009 0.842
+  matb           reve Within-session oracle store (upper reference)   target session   target session    yes delta vs population head (within-session queries) 27  0.039  0.026  0.053 0.000
+  matb      bandpower                               Population head             none             none    yes                                          accuracy 27  0.509  0.481  0.537   NaN
+  matb      bandpower              Self-labelled store (nested tau)             none earlier sessions    yes                          delta vs population head 27 -0.020 -0.037 -0.002 0.039
+  matb      bandpower                   Oracle store (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.046  0.025  0.067 0.000
+  matb      bandpower          Subject-specific head (sessions 1+2) earlier sessions earlier sessions    yes                          delta vs population head 27  0.059  0.007  0.110 0.038
+  matb      bandpower           Causal running-mean centring (W=60)             none    causal stream    yes    delta vs population head (post-warm-up epochs) 27  0.094  0.057  0.131 0.000
+  matb      bandpower                          Per-session centring             none    whole session     no                          delta vs population head 27  0.117  0.089  0.142 0.000
+  matb      bandpower                           CORAL (per session)             none    whole session     no                          delta vs population head 27  0.042  0.017  0.069 0.005
+  matb      bandpower                   Oracle store after centring earlier sessions    whole session     no                             delta vs centred head 27  0.022 -0.003  0.049 0.114
+  matb      bandpower                      Oracle store after CORAL earlier sessions    whole session     no                               delta vs CORAL head 27  0.024  0.005  0.044 0.021
+  matb      bandpower Within-session oracle store (upper reference)   target session   target session    yes delta vs population head (within-session queries) 27  0.144  0.118  0.173 0.000
+  matb      bandpower              Euclidean alignment (raw signal)             none    whole session     no                          delta vs population head 27  0.003 -0.029  0.037 0.876
+  matb      bandpower        Oracle store after Euclidean alignment earlier sessions    whole session     no                                  delta vs EA head 27  0.045  0.026  0.063 0.000
+  matb        riemann        Riemannian tangent space, no alignment             none             none    yes                                          accuracy 27  0.439  0.416  0.462   NaN
+  matb        riemann   Riemannian tangent space vs band power head             none             none    yes               delta vs band-power population head 27 -0.070 -0.102 -0.037 0.000
+  matb        riemann                        Riemannian re-centring             none    whole session     no                  delta vs unaligned tangent space 27  0.075  0.038  0.112 0.001
+  matb        riemann              Riemannian re-centring, accuracy             none    whole session     no                                          accuracy 27  0.514  0.476  0.551   NaN
+  matb        riemann                   Oracle store, tangent space earlier sessions earlier sessions    yes                       delta vs tangent-space head 27  0.023  0.013  0.032 0.000
+  matb        riemann                Oracle store after re-centring earlier sessions    whole session     no                          delta vs re-centred head 27  0.056  0.039  0.073 0.000

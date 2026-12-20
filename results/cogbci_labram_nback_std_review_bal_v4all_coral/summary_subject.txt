@@ -1,0 +1,39 @@
+# cogbci_labram_nback_std_review_bal_v4all_coral — participant-level inference (one value per subject = mean over seeds)
+# unique subjects 27; appearances per subject as test subject: min 7, median 7, max 7
+                              condition  mean_acc  sd_subjects  n_subjects  delta  ci95_lo  ci95_hi  perm_p  hl_delta  frac_improved  wilcoxon_p
+             baseline@causal_centre_w15     0.381        0.054          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+    baseline@causal_centre_w15_postwarm     0.382        0.057          27  0.017    0.007    0.027   0.003     0.017          0.704       0.005
+             baseline@causal_centre_w30     0.385        0.058          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+    baseline@causal_centre_w30_postwarm     0.388        0.059          27  0.023    0.011    0.034   0.001     0.023          0.778       0.001
+             baseline@causal_centre_w60     0.390        0.068          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+    baseline@causal_centre_w60_postwarm     0.394        0.068          27  0.031    0.013    0.048   0.002     0.032          0.778       0.001
+                          baseline@none     0.365        0.050          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+             baseline@none_postwarm_w15     0.365        0.049          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+             baseline@none_postwarm_w30     0.366        0.048          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+             baseline@none_postwarm_w60     0.363        0.056          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+                baseline@session_centre     0.387        0.065          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+                 baseline@session_coral     0.371        0.051          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+                   baseline_within@none     0.368        0.051          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+         baseline_within@session_centre     0.388        0.068          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+          baseline_within@session_coral     0.371        0.050          27    NaN      NaN      NaN     NaN       NaN            NaN         NaN
+         cross_oracle@causal_centre_w15     0.393        0.056          27  0.012   -0.001    0.025   0.087     0.013          0.667       0.062
+cross_oracle@causal_centre_w15_postwarm     0.395        0.057          27  0.013    0.001    0.026   0.064     0.011          0.667       0.046
+         cross_oracle@causal_centre_w30     0.396        0.058          27  0.011   -0.003    0.024   0.148     0.012          0.704       0.086
+cross_oracle@causal_centre_w30_postwarm     0.402        0.059          27  0.014    0.001    0.026   0.051     0.012          0.630       0.044
+         cross_oracle@causal_centre_w60     0.398        0.061          27  0.008   -0.007    0.023   0.299     0.013          0.667       0.135
+cross_oracle@causal_centre_w60_postwarm     0.406        0.064          27  0.012   -0.003    0.026   0.137     0.012          0.704       0.095
+                      cross_oracle@none     0.384        0.061          27  0.019    0.004    0.033   0.024     0.020          0.667       0.025
+            cross_oracle@session_centre     0.396        0.065          27  0.009   -0.006    0.023   0.252     0.009          0.556       0.279
+             cross_oracle@session_coral     0.383        0.041          27  0.012   -0.004    0.029   0.165     0.013          0.667       0.194
+                    cross_permuted@none     0.353        0.025          27 -0.012   -0.023   -0.000   0.059    -0.013          0.407       0.044
+          cross_permuted@session_centre     0.361        0.036          27 -0.026   -0.038   -0.013   0.001    -0.028          0.185       0.001
+           cross_permuted@session_coral     0.347        0.025          27 -0.024   -0.036   -0.012   0.001    -0.024          0.296       0.002
+                  cross_population@none     0.357        0.033          27 -0.008   -0.017    0.001   0.107    -0.008          0.444       0.095
+        cross_population@session_centre     0.369        0.044          27 -0.018   -0.028   -0.008   0.002    -0.019          0.296       0.003
+         cross_population@session_coral     0.353        0.031          27 -0.018   -0.029   -0.006   0.005    -0.021          0.148       0.001
+              retrieval_only_cross@none     0.368        0.050          27  0.003   -0.017    0.023   0.797     0.003          0.593       0.786
+    retrieval_only_cross@session_centre     0.374        0.048          27 -0.013   -0.038    0.014   0.353    -0.013          0.444       0.361
+     retrieval_only_cross@session_coral     0.370        0.036          27 -0.001   -0.022    0.021   0.961    -0.000          0.481       0.991
+                     within_oracle@none     0.459        0.060          27  0.091    0.070    0.113   0.000     0.088          1.000       0.000
+           within_oracle@session_centre     0.473        0.068          27  0.085    0.063    0.108   0.000     0.079          0.926       0.000
+            within_oracle@session_coral     0.437        0.048          27  0.066    0.048    0.084   0.000     0.063          0.963       0.000

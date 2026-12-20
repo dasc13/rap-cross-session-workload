@@ -1,0 +1,77 @@
+family,representation,method,labels,target_data,causal,quantity,n,mean,lo,hi,p
+nback,labram,Population head,none,none,yes,accuracy,27,0.3651734414806245,0.3463679010664179,0.3828296509181673,
+nback,labram,Self-labelled store (nested tau),none,earlier sessions,yes,delta vs population head,27,-0.0050851487019481535,-0.016744804143773093,0.006109907333811684,0.4040797960101995
+nback,labram,Oracle store (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.01872827226391197,0.00355782194790529,0.03319352840853063,0.02424878756062197
+nback,labram,Subject-specific head (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.014715698791321997,-0.0053557425828982715,0.034800249679664295,0.17814109294535274
+nback,labram,Causal running-mean centring (W=60),none,causal stream,yes,delta vs population head (post-warm-up epochs),27,0.029729446879015974,0.013884569828835366,0.04552735263003558,0.0014999250037498126
+nback,labram,Per-session centring,none,whole session,no,delta vs population head,27,0.021653780637631487,0.010816650496529476,0.032493687338515466,0.0012999350032498376
+nback,labram,CORAL (per session),none,whole session,no,delta vs population head,27,0.005604179587877049,-0.0066926304450630435,0.017420651501659275,0.38678066096695163
+nback,labram,Oracle store after centring,earlier sessions,whole session,no,delta vs centred head,27,0.008727629665731117,-0.006128909507551381,0.02309365002409987,0.256337183140843
+nback,labram,Oracle store after CORAL,earlier sessions,whole session,no,delta vs CORAL head,27,0.012414104291186615,-0.004525223293710042,0.029102281657466457,0.16529173541322933
+nback,labram,Within-session oracle store (upper reference),target session,target session,yes,delta vs population head (within-session queries),27,0.09087111840018718,0.07072288274039995,0.11260130958890985,4.999750012499375e-05
+nback,reve,Population head,none,none,yes,accuracy,27,0.3978858937627572,0.3733005223242223,0.42249875571222356,
+nback,reve,Self-labelled store (nested tau),none,earlier sessions,yes,delta vs population head,27,-0.027687879658661155,-0.04272315991560018,-0.012887933344736986,0.0014499275036248187
+nback,reve,Oracle store (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,-0.003764654619008188,-0.015872765136919764,0.00888876478540401,0.5751212439378031
+nback,reve,Subject-specific head (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.0039312337654768,-0.04229599730153411,0.052164460038277724,0.8779561021948903
+nback,reve,Causal running-mean centring (W=60),none,causal stream,yes,delta vs population head (post-warm-up epochs),27,0.0398647695953771,0.020206173906708567,0.06018848226217488,0.0007999600019999
+nback,reve,Per-session centring,none,whole session,no,delta vs population head,27,0.05031185628050678,0.03458512294050894,0.06689659474416167,4.999750012499375e-05
+nback,reve,CORAL (per session),none,whole session,no,delta vs population head,27,0.007649192447518165,-0.00839702701860282,0.02303533755257562,0.3641317934103295
+nback,reve,Oracle store after centring,earlier sessions,whole session,no,delta vs centred head,27,-0.013905342410646537,-0.028644535153880425,8.261414987215458e-05,0.06919654017299134
+nback,reve,Oracle store after CORAL,earlier sessions,whole session,no,delta vs CORAL head,27,-0.016771955071384778,-0.02899725693977032,-0.00429252152580972,0.015349232538373081
+nback,reve,Within-session oracle store (upper reference),target session,target session,yes,delta vs population head (within-session queries),27,0.1011297760846211,0.07854884724888975,0.12527329949870578,4.999750012499375e-05
+nback,bandpower,Population head,none,none,yes,accuracy,27,0.3942461252685569,0.3681884023379124,0.42290057551868043,
+nback,bandpower,Self-labelled store (nested tau),none,earlier sessions,yes,delta vs population head,27,-0.013104613286497455,-0.032513075677132255,0.006671562232518955,0.23418829058547072
+nback,bandpower,Oracle store (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.023843364457258383,-0.004982523660044723,0.05193981196510721,0.11924403779811009
+nback,bandpower,Subject-specific head (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.03162823532782186,-0.03355184840422144,0.0966012453315304,0.3666316684165792
+nback,bandpower,Causal running-mean centring (W=60),none,causal stream,yes,delta vs population head (post-warm-up epochs),27,0.03354845722186913,0.00550912593242606,0.06416819856960713,0.03694815259237038
+nback,bandpower,Per-session centring,none,whole session,no,delta vs population head,27,0.04512012337741238,0.020275469718439434,0.07010076260631319,0.002449877506124694
+nback,bandpower,CORAL (per session),none,whole session,no,delta vs population head,27,-0.002348073112213146,-0.02403217449099325,0.020567647899112678,0.83990800459977
+nback,bandpower,Oracle store after centring,earlier sessions,whole session,no,delta vs centred head,27,0.046659153265093636,0.02349399357647686,0.07143226725438188,0.00039998000099995
+nback,bandpower,Oracle store after CORAL,earlier sessions,whole session,no,delta vs CORAL head,27,0.047825449531797536,0.022129052598478208,0.07381499083883825,0.0014999250037498126
+nback,bandpower,Within-session oracle store (upper reference),target session,target session,yes,delta vs population head (within-session queries),27,0.2166048316127833,0.18267393097931536,0.2525653346384919,4.999750012499375e-05
+nback,bandpower,Euclidean alignment (raw signal),none,whole session,no,delta vs population head,27,0.00047674619710505976,-0.02454945406293516,0.025413682783159947,0.9678516074196291
+nback,bandpower,Oracle store after Euclidean alignment,earlier sessions,whole session,no,delta vs EA head,27,0.025214772208020618,-0.0006572994730715264,0.052901094498886074,0.07804609769511524
+nback,riemann,"Riemannian tangent space, no alignment",none,none,yes,accuracy,27,0.3618185320396672,0.3479999741361476,0.3759312393033841,
+nback,riemann,Riemannian tangent space vs band power head,none,none,yes,delta vs band-power population head,27,-0.032427593228889766,-0.059538115166837,-0.007859342712821047,0.01984900754962252
+nback,riemann,Riemannian re-centring,none,whole session,no,delta vs unaligned tangent space,27,0.019662866635649073,-0.00822238418566743,0.04804529323168353,0.19894005299735013
+nback,riemann,"Riemannian re-centring, accuracy",none,whole session,no,accuracy,27,0.38148139867531616,0.3494691882255432,0.41464182599494126,
+nback,riemann,"Oracle store, tangent space",earlier sessions,earlier sessions,yes,delta vs tangent-space head,27,0.01166931037034731,-0.0003185847511348901,0.024871349586669297,0.08259587020648967
+nback,riemann,Oracle store after re-centring,earlier sessions,whole session,no,delta vs re-centred head,27,0.03886938848711158,0.02009924670823095,0.05745459124881455,0.0006499675016249188
+matb,labram,Population head,none,none,yes,accuracy,27,0.5313643423096158,0.5050929216352101,0.5574534733738714,
+matb,labram,Self-labelled store (nested tau),none,earlier sessions,yes,delta vs population head,27,-0.03064044855089633,-0.04130142936113087,-0.021110716259970012,4.999750012499375e-05
+matb,labram,Oracle store (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.008818342151675497,-0.0016590328779383541,0.01879688857300797,0.11099445027748613
+matb,labram,Subject-specific head (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,-0.003501013451262212,-0.031879623048777304,0.023403485219405586,0.807959602019899
+matb,labram,Causal running-mean centring (W=60),none,causal stream,yes,delta vs population head (post-warm-up epochs),27,0.01654846335697398,0.0020638673120942446,0.03216068145146156,0.03944802759862007
+matb,labram,Per-session centring,none,whole session,no,delta vs population head,27,0.032325146753007454,0.020242043749506423,0.04535589249519597,4.999750012499375e-05
+matb,labram,CORAL (per session),none,whole session,no,delta vs population head,27,-0.007554818500092129,-0.025797599305061984,0.010634657400826565,0.4266786660666967
+matb,labram,Oracle store after centring,earlier sessions,whole session,no,delta vs centred head,27,-0.00829187396351575,-0.02148056016215221,0.005028429282160637,0.24073796310184492
+matb,labram,Oracle store after CORAL,earlier sessions,whole session,no,delta vs CORAL head,27,-0.0039221880017899936,-0.017768959435626126,0.009423780568059183,0.5805209739513024
+matb,labram,Within-session oracle store (upper reference),target session,target session,yes,delta vs population head (within-session queries),27,0.02792183980302792,0.015244381581015251,0.03976242862381475,0.00024998750062496874
+matb,reve,Population head,none,none,yes,accuracy,27,0.527231567032562,0.4984330990549895,0.5557141540972386,
+matb,reve,Self-labelled store (nested tau),none,earlier sessions,yes,delta vs population head,27,-0.012845823791097423,-0.024191213245939622,-0.0003685277317117973,0.0464476776161192
+matb,reve,Oracle store (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.01937402932427808,0.00837084419173974,0.03037787254205164,0.0030998450077496125
+matb,reve,Subject-specific head (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,-0.013951406986232864,-0.059122377530337736,0.033772934270446704,0.5642217889105545
+matb,reve,Causal running-mean centring (W=60),none,causal stream,yes,delta vs population head (post-warm-up epochs),27,0.06904574280460807,0.03988892641374913,0.1035686142069121,0.00014999250037498125
+matb,reve,Per-session centring,none,whole session,no,delta vs population head,27,0.08199742030587803,0.05204138039958936,0.1173260680723367,4.999750012499375e-05
+matb,reve,CORAL (per session),none,whole session,no,delta vs population head,27,0.002395430256126779,-0.024428123930611473,0.030614783226723535,0.8698065096745162
+matb,reve,Oracle store after centring,earlier sessions,whole session,no,delta vs centred head,27,0.0004474979599357856,-0.007450182947695386,0.009055252836347371,0.9170541472926353
+matb,reve,Oracle store after CORAL,earlier sessions,whole session,no,delta vs CORAL head,27,-0.0010266129669114776,-0.010635315486061758,0.009109215825633711,0.8424078796060197
+matb,reve,Within-session oracle store (upper reference),target session,target session,yes,delta vs population head (within-session queries),27,0.03934202944103934,0.025510765362250522,0.053119597674053116,4.999750012499375e-05
+matb,bandpower,Population head,none,none,yes,accuracy,27,0.5088841506751953,0.48145515807207345,0.5369198978651715,
+matb,bandpower,Self-labelled store (nested tau),none,earlier sessions,yes,delta vs population head,27,-0.019742557055989887,-0.03727460580694411,-0.0015794045644791934,0.039098045097745115
+matb,bandpower,Oracle store (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.04585537918871253,0.025007238937587214,0.06670351943983785,0.00024998750062496874
+matb,bandpower,Subject-specific head (sessions 1+2),earlier sessions,earlier sessions,yes,delta vs population head,27,0.05885914343625788,0.0067907815420253145,0.10971597041248783,0.037648117594120296
+matb,bandpower,Causal running-mean centring (W=60),none,causal stream,yes,delta vs population head (post-warm-up epochs),27,0.09418739915193816,0.0573379864160006,0.13111373785132646,9.99950002499875e-05
+matb,bandpower,Per-session centring,none,whole session,no,delta vs population head,27,0.11669167390560427,0.08936665876964384,0.14212074547895445,4.999750012499375e-05
+matb,bandpower,CORAL (per session),none,whole session,no,delta vs population head,27,0.042143778462186435,0.016871989260048962,0.06870475664008004,0.0047997600119994
+matb,bandpower,Oracle store after centring,earlier sessions,whole session,no,delta vs centred head,27,0.022480191634420485,-0.0027376345784305765,0.049145805364710825,0.11394430278486076
+matb,bandpower,Oracle store after CORAL,earlier sessions,whole session,no,delta vs CORAL head,27,0.02429650688357156,0.005448945747453201,0.04393377030192951,0.021448927553622318
+matb,bandpower,Within-session oracle store (upper reference),target session,target session,yes,delta vs population head (within-session queries),27,0.14374770810414378,0.11750222641311751,0.17282204410917282,4.999750012499375e-05
+matb,bandpower,Euclidean alignment (raw signal),none,whole session,no,delta vs population head,27,0.0027902813972465784,-0.028905077785674794,0.0369067361604675,0.8761061946902655
+matb,bandpower,Oracle store after Euclidean alignment,earlier sessions,whole session,no,delta vs EA head,27,0.044881413040617026,0.025532390955276523,0.06291294848508781,0.0002999850007499625
+matb,riemann,"Riemannian tangent space, no alignment",none,none,yes,accuracy,27,0.4385743241464634,0.4163040617020716,0.46244965647950725,
+matb,riemann,Riemannian tangent space vs band power head,none,none,yes,delta vs band-power population head,27,-0.070309826528732,-0.10187225249414304,-0.037010713627629054,0.0002999850007499625
+matb,riemann,Riemannian re-centring,none,whole session,no,delta vs unaligned tangent space,27,0.07507436363157755,0.03758917054936955,0.11214035641896336,0.0006499675016249188
+matb,riemann,"Riemannian re-centring, accuracy",none,whole session,no,accuracy,27,0.5136486877780408,0.47624312300929217,0.5512128510884731,
+matb,riemann,"Oracle store, tangent space",earlier sessions,earlier sessions,yes,delta vs tangent-space head,27,0.022532838453236465,0.013082734475769305,0.03235147016241543,0.00024998750062496874
+matb,riemann,Oracle store after re-centring,earlier sessions,whole session,no,delta vs re-centred head,27,0.056174155676643245,0.038800047382136944,0.07325804838242651,4.999750012499375e-05

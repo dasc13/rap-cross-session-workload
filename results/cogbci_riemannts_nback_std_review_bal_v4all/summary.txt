@@ -1,0 +1,73 @@
+# review arms: cogbci_riemannts_nback_std_review_bal_v4all | 27 subjects | k=5 | head backend torch | per-subject means over seeds
+
+## Alignment arms (accuracy on session-3 queries; head retrained per mode)
+mode                  causal_centre_w15  causal_centre_w15_postwarm  causal_centre_w30  causal_centre_w30_postwarm  causal_centre_w60  causal_centre_w60_postwarm  none  none_postwarm_w15  none_postwarm_w30  none_postwarm_w60  session_centre
+cond                                                                                                                                                                                                                                            
+baseline                          0.360                       0.361              0.362                       0.363              0.366                       0.374 0.362              0.361              0.360              0.359           0.375
+baseline_within                     NaN                         NaN                NaN                         NaN                NaN                         NaN 0.360                NaN                NaN                NaN           0.374
+cross_oracle                      0.389                       0.391              0.391                       0.396              0.397                       0.411 0.373                NaN                NaN                NaN           0.413
+cross_permuted                      NaN                         NaN                NaN                         NaN                NaN                         NaN 0.360                NaN                NaN                NaN           0.370
+cross_population                    NaN                         NaN                NaN                         NaN                NaN                         NaN 0.361                NaN                NaN                NaN           0.379
+retrieval_only_cross                NaN                         NaN                NaN                         NaN                NaN                         NaN 0.369                NaN                NaN                NaN           0.421
+within_oracle                       NaN                         NaN                NaN                         NaN                NaN                         NaN 0.493                NaN                NaN                NaN           0.590
+
+## Nearest-neighbour diagnostics (mean over subjects)
+mode                             none  session_centre
+mixed_null_from_session3        0.190           0.191
+same_label_topk_cross           0.364           0.407
+same_label_top1_cross           0.367           0.416
+same_label_topk_within          0.657           0.703
+chance_same_label               0.333           0.333
+mixed_frac_from_session3        0.989           0.694
+mixed_share_session3            0.191           0.191
+mixed_same_label                0.655           0.637
+mixed_same_label_old_neighbours 0.294           0.393
+
+## Causal centring (session 3 in time order; warm-up W epochs)
+condition
+baseline@causal_centre_w15                0.360
+baseline@causal_centre_w15_postwarm       0.361
+baseline@causal_centre_w30                0.362
+baseline@causal_centre_w30_postwarm       0.363
+baseline@causal_centre_w60                0.366
+baseline@causal_centre_w60_postwarm       0.374
+cross_oracle@causal_centre_w15            0.389
+cross_oracle@causal_centre_w15_postwarm   0.391
+cross_oracle@causal_centre_w30            0.391
+cross_oracle@causal_centre_w30_postwarm   0.396
+cross_oracle@causal_centre_w60            0.397
+cross_oracle@causal_centre_w60_postwarm   0.411
+
+## Mixed-store null (class-matched expected same-session share)
+                mixed_frac_from_session3  mixed_null_from_session3  mixed_share_session3
+mode                                                                                    
+none                               0.989                     0.190                 0.191
+session_centre                     0.694                     0.191                 0.191
+
+## k sweep (unaligned)
+             cross_oracle  cross_oracle_no_smoothing  cross_oracle_no_prior_correction  retrieval_only_cross  within_oracle  baseline  baseline_within
+k  weighted                                                                                                                                           
+1  False            0.365                      0.367                             0.365                 0.367          0.421     0.362            0.360
+   True             0.365                      0.367                             0.365                 0.367          0.421     0.362            0.360
+3  False            0.371                      0.377                             0.371                 0.370          0.473     0.362            0.360
+   True             0.371                      0.377                             0.371                 0.370          0.474     0.362            0.360
+5  False            0.373                      0.382                             0.373                 0.369          0.493     0.362            0.360
+   True             0.374                      0.381                             0.373                 0.374          0.493     0.362            0.360
+10 False            0.376                      0.382                             0.376                 0.378          0.506     0.362            0.360
+   True             0.375                      0.382                             0.375                 0.379          0.508     0.362            0.360
+20 False            0.373                      0.375                             0.373                 0.377          0.495     0.362            0.360
+   True             0.374                      0.375                             0.373                 0.379          0.496     0.362            0.360
+50 False            0.375                      0.375                             0.375                 0.376          0.422     0.362            0.360
+   True             0.375                      0.375                             0.375                 0.376          0.428     0.362            0.360
+
+## Balanced metrics (unaligned, k=5)
+condition     baseline  cross_oracle
+acc              0.362         0.373
+balanced_acc     0.362         0.373
+macro_f1         0.297         0.310
+recall_0         0.372         0.377
+recall_1         0.321         0.308
+recall_2         0.392         0.434
+pred_share_0     0.345         0.346
+pred_share_1     0.319         0.302
+pred_share_2     0.336         0.352

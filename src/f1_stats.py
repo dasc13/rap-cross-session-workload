@@ -49,7 +49,7 @@ def test_block(d_by_enc, label):
         d = d_by_enc[enc]
         p, npat = exact_signflip_lower_mitm(d.d.values)
         rows.append(dict(analysis=label, encoder=enc, n=len(d), baseline=d.baseline.mean(), cross_oracle=d.cross_oracle.mean(),
-                         delta=d.d.mean(), upper95_onesided=boot_upper(d.d.values), n_improved=int((d.d > 0).sum()),
+                         delta=d.d.mean(), upper95_onesided=boot_upper(d.d.values), n_improved=int((d.d > 1e-9).sum()),
                          n_patterns=npat, p_exact=p))
     t = pd.DataFrame(rows)
     t["p_holm"], t["reject_H0"] = holm(t.p_exact.values)

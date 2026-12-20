@@ -2,9 +2,9 @@
 REM Paper 1, D51 (10 Dec 2026): cross-session alignment baselines requested in the TCDS pre-submission review.
 REM Exploratory (not in the OSF registrations; to be recorded in Table S15). Same 27 recordings and
 REM balanced 21-split schedule as run_v4all.bat. Earlier results are not overwritten.
-REM Run from the src folder:   run_alignment_baselines.bat
+REM Run from C:\code\eeg_thesis\src:   run_alignment_baselines.bat
 setlocal
-set PY=python
+set PY=C:\condaenvs\eeg\python.exe
 set A=--seeds 7 --split_schedule balanced --folds 3 --standardise --cache_tag v4all --no_sequential
 
 REM 1. Raw-signal caches: Euclidean-aligned band power, Riemannian tangent space (unaligned and re-centred)
