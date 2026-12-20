@@ -1,0 +1,30 @@
+// v13 colours (20 Dec 2026): navy #1f4e79, steel blue #4a90c2, gold, grey; no red (Fig. 3 uses red for the session effect)
+digraph G {
+  graph [rankdir=TB, nodesep=0.45, ranksep=0.42, fontname="Helvetica", splines=ortho, newrank=true, pad=0.15];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, penwidth=1.1, margin="0.14,0.09"];
+  edge  [fontname="Helvetica", fontsize=9.5, penwidth=1.0, arrowsize=0.7];
+  subgraph cluster_pop { label="Population path"; fontsize=11; fontname="Helvetica-Bold"; style="rounded,dashed"; color="#7a7a7a";
+  x [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>New EEG epoch <I>x</I></TD></TR><TR><TD>4 s, <I>C</I> channels, 200 Hz</TD></TR></TABLE>>, fillcolor="#fbf0d6", color="#c08a1e"];
+  f [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>Representation <I>f</I></TD></TR><TR><TD>(frozen LaBraM or REVE encoder, or band power)</TD></TR></TABLE>>, fillcolor="#fbf0d6", color="#c08a1e"];
+  e [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>Embedding <I>e</I> = <I>f</I>(<I>x</I>) ∈ ℝ<SUP><I>D</I></SUP></TD></TR></TABLE>>, fillcolor="#fbf0d6", color="#c08a1e"];
+  h [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>Population classifier <I>h</I></TD></TR><TR><TD>(linear, trained on other participants)</TD></TR></TABLE>>, fillcolor="#e8ecf2", color="#1f4e79"];
+  pm [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD><B>p</B><SUB>model</SUB> = <I>h</I>(<I>e</I>)</TD></TR></TABLE>>, fillcolor="#e8ecf2", color="#1f4e79"];
+  }
+  subgraph cluster_per { label="Personal retrieval path"; fontsize=11; fontname="Helvetica-Bold"; style="rounded,dashed"; color="#7a7a7a";
+  S [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>Personal store <I>S</I><SUB><I>s</I></SUB></TD></TR><TR><TD>{(<I>e</I><SUB><I>i</I></SUB>, <I>ỹ</I><SUB><I>i</I></SUB>, session<SUB><I>i</I></SUB>, <I>t</I><SUB><I>i</I></SUB>)}</TD></TR></TABLE>>, fillcolor="#cfe4f5", color="#4a90c2"];
+  knn [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>Cosine similarity to <I>e</I></TD></TR><TR><TD>top <I>k</I> = 5 neighbours <I>N</I><SUB><I>k</I></SUB>(<I>e</I>, <I>S</I><SUB><I>s</I></SUB>)</TD></TR></TABLE>>, fillcolor="#cfe4f5", color="#4a90c2"];
+  pp [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD><I>p</I><SUB>prior</SUB>(<I>y</I>) = (<I>n</I><SUB><I>y</I></SUB> + 1) / (<I>k</I> + <I>K</I>)</TD></TR><TR><TD>unweighted count; cosine-weighted variant also tested</TD></TR></TABLE>>, fillcolor="#cfe4f5", color="#4a90c2"];
+  }
+  fuse [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>Reweighting</TD></TR><TR><TD><I>p</I><SUB>final</SUB>(<I>y</I>) ∝ <I>p</I><SUB>model</SUB>(<I>y</I>) · <I>p</I><SUB>prior</SUB>(<I>y</I>) / <I>p</I><SUB>pop</SUB>(<I>y</I>)</TD></TR></TABLE>>, fillcolor="#e8ecf2", color="#1f4e79"];
+  yhat [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>Prediction <I>ŷ</I> = argmax<SUB><I>y</I></SUB> <I>p</I><SUB>final</SUB>(<I>y</I>)</TD></TR></TABLE>>, fillcolor="#e8ecf2", color="#1f4e79"];
+  gate [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="0"><TR><TD>max<SUB><I>y</I></SUB> <I>p</I><SUB>final</SUB>(<I>y</I>) ≥ <I>τ</I> ?</TD></TR></TABLE>>, shape=diamond, style="filled", fillcolor="#e8ecf2", color="#1f4e79", margin="0.02,0.02"];
+  disc [label="Discard", fillcolor="#eeeeee", color="#7f7f7f"];
+  x -> f -> e -> h -> pm;
+  e -> knn [xlabel=< query <I>e</I> >];
+  S -> knn -> pp;
+  pm -> fuse; pp -> fuse;
+  fuse -> yhat -> gate;
+  gate -> disc [xlabel=" no "];
+  gate -> S [xlabel=< yes: write back (<I>e</I>, <I>ŷ</I>) >, color="#4a90c2", fontcolor="#2c6a9a", constraint=false, style=bold];
+  {rank=same; pm; pp;}
+}
