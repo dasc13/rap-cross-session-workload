@@ -1,0 +1,13 @@
+task,encoder,store_gain_vs,spearman,p
+nback,labram,label match above chance,0.7405372405372405,1.0026262039719291e-05
+nback,labram,same-session share,0.1800976800976801,0.36869792013647085
+nback,reve,label match above chance,0.49267399267399264,0.00903232640736793
+nback,reve,same-session share,0.13186813186813187,0.5120451607063372
+nback,bandpower,label match above chance,0.7905982905982906,9.251319318281472e-07
+nback,bandpower,same-session share,-0.10317460317460315,0.6085718476784561
+matb,labram,label match above chance,0.3415305715708958,0.08124044498403694
+matb,labram,same-session share,-0.31011310403232195,0.11543154601330695
+matb,reve,label match above chance,0.29426129426129427,0.1362532817667362
+matb,reve,same-session share,-0.16971916971916973,0.3973732660210697
+matb,bandpower,label match above chance,0.7905982905982906,9.251319318281472e-07
+matb,bandpower,same-session share,-0.27472527472527475,0.16549648175108944

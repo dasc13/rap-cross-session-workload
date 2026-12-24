@@ -1,0 +1,13 @@
+analysis,encoder,smallest_excluded_unadj,smallest_excluded_holm,monotone
+"N-back, all 27",labram,0.0325,0.035,True
+"N-back, all 27",reve,0.0075,0.011,True
+"N-back, all 27",bandpower,0.0495,0.0495,True
+"N-back, C1b (7 unseen)",labram,0.0695,0.0755,True
+"N-back, C1b (7 unseen)",reve,0.053,0.0755,True
+"N-back, C1b (7 unseen)",bandpower,0.14,0.14,True
+"N-back, no interrupted session",labram,0.03,0.0335,True
+"N-back, no interrupted session",reve,0.007,0.011,True
+"N-back, no interrupted session",bandpower,0.0565,0.0565,True
+"MATB, all 27 (exploratory)",labram,0.018,0.021,True
+"MATB, all 27 (exploratory)",reve,0.0295,0.0315,True
+"MATB, all 27 (exploratory)",bandpower,0.065,0.065,True

@@ -50,7 +50,10 @@ All scripts are in `src/` and are run from that folder. The `.bat` files list th
 | Full-sample cross-session analyses | `run_v4all.bat` (`run_cross_session.py`, `run_decay.py`, `run_review_arms.py`, `f1_stats.py`, `subject_level_stats.py`) | Main Tables IV and V, Supplementary Tables S3-S7, S11-S14 |
 | Cross-fitted thresholds for self-labelled stores | `run_xfit.bat` | `*_xfit*` result folders |
 | Alignment baselines (CORAL, Euclidean alignment, Riemannian re-centring) | `run_alignment_baselines.bat` (`prep_alignment_caches.py`, `run_review_arms.py`) | Alignment comparison |
-| Figures | `make_fig_gains.py`, `make_fig_effects.py`, `make_fig_similarity.py` | Main Figs. 2 and 3 |
+| Margin sensitivity (post hoc: two, three and seven points beside the registered five) | `margin_sensitivity.py` | `results/margin_sensitivity/`, Supplementary Table S18 |
+| Neighbours in the seven unseen participants (post hoc) | `neighbours_unseen.py` | `results/neighbours_unseen/`, Supplementary Section S-IV |
+| Session dominance or missing workload information (post hoc) | `explanations.py` | `results/explanations/`, Supplementary Table S19 |
+| Figures | `make_fig_gains.py`, `make_fig_effects.py` (values), then `make_figs_v14.py` (final figures). `make_fig_similarity.py` is an earlier figure | Main Figs. 1 to 3 |
 | Every number in the paper | `v010_numbers.py` | one JSON file of all reported values |
 
 Splits use the balanced schedule in `src/splits.py`: three folds of nine participants, repeated with seven permutations (21 splits), so every participant is tested seven times. Each result folder contains its `split_schedule.csv`.
